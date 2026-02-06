@@ -1,4 +1,4 @@
-##Hello👋! My name is Balezin Maxim 👨‍💻
+## Hello👋! My name is Balezin Maxim 👨‍💻
 
 💻 **Studying at the DREC MIPT**  
 📌 **Moscow, Russia**
